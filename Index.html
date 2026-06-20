@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Shifra 🤍</title>
+    <!-- Importing clean body text and a sweet cursive font for her name -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe5ec 50%, #ffcad4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Floating background sparkles/hearts for a comforting, cute atmosphere */
+        .sparkle {
+            position: absolute;
+            color: rgba(255, 182, 193, 0.6);
+            font-size: 1.5rem;
+            pointer-events: none;
+            animation: floatUp 6s infinite linear;
+        }
+        .s1 { left: 10%; animation-duration: 7s; font-size: 2rem; }
+        .s2 { left: 85%; animation-duration: 5s; animation-delay: 2s; }
+        .s3 { left: 20%; bottom: 10%; animation-duration: 8s; animation-delay: 1s; }
+        .s4 { left: 75%; top: 15%; animation-duration: 6s; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* The Frosted Glass Message Card */
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 45px 35px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(255, 182, 193, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            max-width: 460px;
+            width: 100%;
+            text-align: center;
+            z-index: 10;
+            animation: softPop 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Header Layout for her name */
+        .header-name {
+            font-family: 'Caveat', cursive;
+            font-size: 2.5rem;
+            color: #ff7096;
+            margin-bottom: 8px;
+        }
+
+        /* Heart Icon Divider */
+        .heart-divider {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .heart-divider span {
+            width: 6px;
+            height: 6px;
+            background-color: #ffb3c6;
+            border-radius: 50%;
+        }
+
+        .heart-divider svg {
+            fill: #ff7096;
+            width: 24px;
+            height: 24px;
+            animation: heartbeat 1.5s infinite ease-in-out;
+        }
+
+        /* Message Box Styling */
+        .message {
+            font-size: 1.15rem;
+            color: #5c4d50;
+            line-height: 1.8;
+            font-weight: 500;
+            margin-bottom: 28px;
+        }
+
+        /* Soft Footer Tag */
+        .footer-tag {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #ff7096;
+            background: #ffe5ec;
+            padding: 8px 18px;
+            border-radius: 25px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        /* Entrance and Pulse Animations */
+        @keyframes softPop {
+            0% { opacity: 0; transform: scale(0.9) translateY(10px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.14); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Decorative cute elements floating up behind the card -->
+    <div class="sparkle s1">🌸</div>
+    <div class="sparkle s2">✨</div>
+    <div class="sparkle s3">🤍</div>
+    <div class="sparkle s4">🧸</div>
+
+    <!-- Main Card Container -->
+    <div class="card">
+        <h1 class="header-name">Hiee Shifra,</h1>
+        
+        <div class="heart-divider">
+            <span></span>
+            <svg viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span></span>
+        </div>
+        
+        <p class="message">
+            I just wanted to say I’m so sorry you’re dealing with all of these things rn. I'm in your corner...no need to text back right now just wanted you to know that I’m and always will be here for you...
+        </p>
+
+        <div class="footer-tag">
+            Always in your corner
+        </div>
+    </div>
+
+</body>
+</html>
